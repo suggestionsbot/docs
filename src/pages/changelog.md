@@ -12,6 +12,7 @@ Review previous changelogs in regard to newly added bot features and when they w
 
 #### User facing changes
 - Fixed an error in one of the more niche dashboard authentication routes
+- Queued suggestions are now supported in the dashboard
 
 #### Technical changes
 - Added support for sending out updates via the update channel
