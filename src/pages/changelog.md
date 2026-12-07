@@ -15,9 +15,11 @@ Review previous changelogs in regard to newly added bot features and when they w
 - Queued suggestions are now supported in the dashboard
 - `/suggest` no longer asks for a thread name if it won't be used
 - Added support for reviewing and changing settings in guilds on the dashboard
+- Don't notify users of queued suggestions being resolved when disabled in settings
 
 #### Technical changes
 - Added support for sending out updates via the update channel
+- Upgraded our CSS library
 
 ### Version 4.7 - November 12th 2026
 
