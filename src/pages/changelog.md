@@ -23,6 +23,7 @@ Review previous changelogs in regard to newly added bot features and when they w
 #### Technical changes
 - Added support for sending out updates via the update channel
 - Upgraded our CSS library
+- Better support for tracing permissions issues
 
 ### Version 4.7 - November 12th 2026
 
