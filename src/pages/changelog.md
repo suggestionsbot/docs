@@ -8,7 +8,7 @@ Review previous changelogs in regard to newly added bot features and when they w
 
 ## Version 4 Changelog
 
-### Version 4.8 - Not Yet Released
+### Version 4.8 - December 15th 2026
 
 #### User facing changes
 - Fixed an error in one of the more niche dashboard authentication routes
