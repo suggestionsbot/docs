@@ -1,0 +1,49 @@
+---
+sidebar_position: 90
+title: Dashboard
+description: Learn about our dashboard and what it supports.
+---
+
+### Overview
+
+Our dashboard lives at [https://dashboard.suggestions.gg](https://dashboard.suggestions.gg). To authenticate you will connect using Discord OAuth. This essentially lets the Suggestions bot know your name, your guilds and other information we need to be able to populate the dashboard.
+
+The dashboard has a couple main functions:
+1. Manage the bots settings.
+2. Review suggestions easier then in Discord (Currently UI only, API coming 2027).
+3. Manage subscriptions.
+
+### Guild Management
+
+The way to use the guild overview is as follows:
+- Navigate to [the guilds page](https://dashboard.suggestions.gg/guilds) or select Access Dashboard on the home page.
+- Click "Manage" on the guild you want to view.
+    - If the bot is not already in the guild you will be prompted to invite the bot.
+- From this page you see multiple sections in two columns. The following describes the view of someone with the `MANAGE_SERVER` permissions. Regular users won't see all this.
+    - The first (center) column contains the following:
+        - Any important issues that require your attention such as misconfigurations.
+        - A list of suggestions from the guild, filterable to Recent, Pending or your suggestions.
+    - The second (right) column contains the following:
+        - Premium status and premium configuration items.
+        - Bot settings grouped into sections.
+        - A help section.
+
+An example of this can also be seen below:
+![](/img/bot/guild_dashboard.png)
+
+There is also a suggestions viewer tab. You can click through to this if you have suggestions from the guild overview page. This is also available from the sidebar.
+
+This page contains all suggestions from your guild and provides an easy way to search and review suggestions. Moderators can also add notes and resolve suggestions from this screen.
+
+An example of this can also be seen below:
+![](/img/bot/guild_dashboard.png)
+
+### Premium Management
+
+The dashboard also offers the ability to purchase and manage subscription with the bot. These help to support us and provide features in return.
+
+For the subscriptions related to a guild see: [https://dashboard.suggestions.gg/stripe/guilds/tokens](https://dashboard.suggestions.gg/stripe/guilds/tokens)
+
+For the subscriptions related to yourself: [https://dashboard.suggestions.gg/stripe/users/tokens](https://dashboard.suggestions.gg/stripe/users/tokens)
+
+For an overview of the premium options on offer see: [https://docs.suggestions.gg/docs/premium](https://docs.suggestions.gg/docs/premium)
