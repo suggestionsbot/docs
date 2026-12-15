@@ -18,6 +18,7 @@ Review previous changelogs in regard to newly added bot features and when they w
 - Don't notify users of queued suggestions being resolved when disabled in settings
 - Add a button in the dashboard to only show shared guilds
 - Add support for modifying settings and viewing / filtering all suggestions in the guild
+- Neutral votes can be configured in `/setup`
 
 #### Technical changes
 - Added support for sending out updates via the update channel
