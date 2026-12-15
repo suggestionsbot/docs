@@ -16,6 +16,8 @@ Review previous changelogs in regard to newly added bot features and when they w
 - `/suggest` no longer asks for a thread name if it won't be used
 - Added support for reviewing and changing settings in guilds on the dashboard
 - Don't notify users of queued suggestions being resolved when disabled in settings
+- Add a button in the dashboard to only show shared guilds
+- Add support for modifying settings and viewing / filtering all suggestions in the guild
 
 #### Technical changes
 - Added support for sending out updates via the update channel
