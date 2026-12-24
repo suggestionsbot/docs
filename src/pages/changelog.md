@@ -12,6 +12,7 @@ Review previous changelogs in regard to newly added bot features and when they w
 
 #### Technical Changes
 - Fixed an error on custom instance startup
+- Made the autocomplete redo better
 
 ### Version 4.8 - December 15th 2026
 
