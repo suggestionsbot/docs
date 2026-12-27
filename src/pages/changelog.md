@@ -13,6 +13,7 @@ Review previous changelogs in regard to newly added bot features and when they w
 #### User facing changes
 - Fixed a sign in issue with OAuth
 - Fixed an issue where blocked users could still make suggestions via buttons
+- Apply custom cooldowns to queued suggestions
 
 #### Technical Changes
 - Fixed an error on custom instance startup
