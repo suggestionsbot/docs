@@ -9,7 +9,10 @@ Review previous changelogs in regard to newly added bot features and when they w
 ## Version 4 Changelog
 
 ### Version 4.9 - Not yet released
+
+#### User facing changes
 - Fixed a sign in issue with OAuth
+- Fixed an issue where blocked users could still make suggestions via buttons
 
 #### Technical Changes
 - Fixed an error on custom instance startup
