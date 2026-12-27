@@ -9,10 +9,12 @@ Review previous changelogs in regard to newly added bot features and when they w
 ## Version 4 Changelog
 
 ### Version 4.9 - Not yet released
+- Fixed a sign in issue with OAuth
 
 #### Technical Changes
 - Fixed an error on custom instance startup
 - Made the autocomplete redo better
+- Various improvements to processing and workers
 
 ### Version 4.8 - December 15th 2026
 
