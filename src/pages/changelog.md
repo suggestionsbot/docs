@@ -8,7 +8,7 @@ Review previous changelogs in regard to newly added bot features and when they w
 
 ## Version 4 Changelog
 
-### Version 4.9 - Not yet released
+### Version 4.9 - December 28th, 2026
 
 We also now offer [custom instances](/docs/custom-instances).
 
