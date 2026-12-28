@@ -1,0 +1,159 @@
+---
+sidebar_position: 5
+title: Custom Instances
+description: Run your own copy of the Suggestions bot, with its own name, avatar and dashboard.
+---
+
+## Overview
+
+A custom instance is your own copy of the Suggestions bot. We host it and keep it up to date, and you choose how it looks.
+
+With a custom instance you get:
+- A bot with your own name and avatar.
+- Your own dashboard, at an address you choose such as `acme-dashboard.suggestions.bot`.
+- Every [premium feature](/docs/premium), in every guild your bot is in as well as user premium for everyone.
+- The option to bring your guild settings over from the main bot.
+
+You can buy one from [our dashboard](https://dashboard.suggestions.gg/stripe/customs/checkout?utm_source=custom-instances&utm_medium=referral&utm_id=suggestion-docs). Pricing is shown before you pay.
+
+## Setting Up Your Instance
+
+Once you have paid, head to [your custom instances](https://dashboard.suggestions.gg/stripe/custom_instances?utm_source=custom-instances&utm_medium=referral&utm_id=suggestion-docs) and click `Configure`. You can save as you go and come back later at your own pace.
+
+### 1. Choose your dashboard address
+
+This is where your dashboard will live. We make one up for you, but we recommend your community's name followed by `-dashboard`, such as `acme-dashboard`.
+
+Click `Save address` before moving on. Discord needs to know this address too, so we can only give you your redirect link once it is saved.
+
+Addresses must be 3 to 32 characters, using lowercase letters, numbers and hyphens. We have a few no-no's such as `support` and `docs` but otherwise you can choose any domain name for your dashboard. We then host it on `suggestions.bot`, so for example you could have `acme-dashboard.suggestions.bot` as your dashboard.
+
+### 2. Create your Discord application
+
+Your bot belongs to you, so you create it in Discord and then give us the details we need to run it.
+
+1. Open the [Discord Developer Portal](https://discord.com/developers/applications) and create a new application. Give it the name you want your bot to have.
+2. On the **Bot** page, set your avatar. Then press **Reset Token** and copy the token.
+3. On the **OAuth2** page, copy the **Client ID**. Then reset and copy the **Client Secret**.
+4. Paste all three into your instance's page on our dashboard and click `Save details`.
+
+:::danger
+
+Never share your bot token or client secret with anyone, including in our Discord server. Anyone who has your token can control your bot.
+
+We will only ever ask for them on the dashboard.
+
+:::
+
+We take security seriously and encrypt this data as soon as you save it with us. As such the dashboard can't show you them again, only that you have saved something.
+
+:::tip
+
+By default, anyone can add your bot to their own guild. To stop this:
+
+1. Open the [Discord Developer Portal](https://discord.com/developers/applications).
+2. On the **Installation** page for your bot, set **Install Link** to **None** and save. Discord won't let you make the bot private until you do.
+3. On the **Bot** page, untick **Public Bot** and save.
+
+After this, only you can invite it.
+
+:::
+
+### 3. Add the redirect
+
+This lets people sign in to your dashboard. Your bot will work in Discord without it, but nobody will be able to use the dashboard.
+
+1. Copy the redirect shown on your instance's page. It looks like `https://acme-dashboard.suggestions.bot/auth/oauth/discord/authorize`.
+2. In the Discord Developer Portal, open your application's **OAuth2** page.
+3. Under **Redirects**, press **Add Redirect** and paste it in exactly as it is.
+4. Press **Save Changes**.
+
+If you change your dashboard address before submitting, remember to update this as well.
+
+### 4. Bring your settings over
+
+*This step is optional.*
+
+If you already use the main Suggestions bot, we support bringing your settings over to the custom instance automatically. Only guilds you manage which already have the bot are listed.
+
+| Copied | Not copied |
+|---|---|
+| Channels, prefixes and other guild settings | Existing suggestions |
+| Premium settings, such as cooldowns and emojis | Votes and notes |
+| Blocked users | Suggestion buttons you have already sent |
+
+Settings are copied when we set your instance up, so changes made to the main bot after that won't carry across. Unfortunately due to technical issues we are unable to copy existing suggestions to custom instances. As such we'd recommend closing out open suggestions first.
+
+### 5. Submit
+
+Check everything over and click `Submit for setup`. Your details are then locked while we deploy your instance, which can take a day or two. We will message you on Discord when it's ready.
+
+Need to change something after submitting? Reach out in [our Discord](https://suggestions.gg/discord) and we can reopen the page for you.
+
+## Once It's Ready
+
+1. Invite your bot to your guild, using the link in the message we send you or `Invite bot` on [your custom instances](https://dashboard.suggestions.gg/stripe/custom_instances?utm_source=custom-instances&utm_medium=referral&utm_id=suggestion-docs).
+2. Open your new dashboard and sign in.
+3. Give your bot access to your suggestions channels. See [Getting Started](/docs/intro) for the permissions it needs.
+4. If you didn't bring your settings over, run `/setup`.
+5. Send a new suggestion button if you use one.
+
+:::tip
+
+The main bot has to stay in your guild for its existing suggestions to keep working, as your new bot can't take over messages it didn't send. We recommend resolving any open suggestions first, then removing the main bot. Until then, members will see both bots' commands.
+
+:::
+
+You can also change your bot's name and avatar in a single guild. See [Premium Configuration](/docs/premium) for details.
+
+## Vote Emojis
+
+Your bot uses 👍, 🤷 and 👎 for votes. The main bot's emojis belong to it, so your bot can't use them unless you upload them yourself.
+
+If you would like to keep the same look, save these and upload them to your own bot:
+
+| Up | Neutral | Down |
+|---|---|---|
+| ![Up vote](/img/bot/up_vote.png) | ![Neutral vote](/img/bot/neutral_vote.png) | ![Down vote](/img/bot/down_vote.png) |
+
+1. In the [Discord Developer Portal](https://discord.com/developers/applications), open your application's **Emojis** page and upload each one.
+2. Copy the text Discord gives you for each emoji. It looks like `<:name:1234567890>`.
+3. Run `/configure guild menu:Configure Premium` and set each vote emoji using that text. You will need to do this in each guild.
+
+You can do the same with any emojis you like. If you brought your settings over, any emojis you had already picked come with them. See [Custom Emojis](premium.mdx#custom-emojis) for more.
+
+## Checking On Your Instance
+
+[Your custom instances](https://dashboard.suggestions.gg/stripe/custom_instances?utm_source=custom-instances&utm_medium=referral&utm_id=suggestion-docs) shows where each one is at:
+
+| Status | What it means |
+|---|---|
+| Needs configuration | We are waiting on you to provide details or submit them. |
+| Setting up | We have everything we need and are deploying it. |
+| Live | Your instance is running. |
+| Having issues | Part of it isn't responding. It may just be restarting. |
+| Offline | Your instance is down. We are told about this automatically. |
+| Expired | We haven't received a payment for it. |
+| Ended | The subscription has ended, and we will take the instance down. |
+
+If you have any concerns reach out to us in [our Discord](https://suggestions.gg/discord).
+
+## Common Questions
+
+### I see "Invalid OAuth2 redirect_uri" when signing in to my dashboard
+
+The redirect in the Discord Developer Portal is missing or doesn't match. Follow [Add the redirect](#3-add-the-redirect) again and make sure you press **Save Changes**.
+
+### I reset my bot token
+
+Your bot will stop working, as we still have the old token. Reach out in [our Discord](https://suggestions.gg/discord) and we will reopen your instance so you can enter the new one.
+
+### Can I use one instance in several guilds?
+
+Absolutely. The instances should easily do a few guilds by default, but if you want more than about 10 please come talk to us as we may need to increase your resource allocations.
+
+### How do I cancel?
+
+You can manage your subscription through the [billing portal](https://dashboard.suggestions.gg/stripe/customer-portal). Once it ends, your bot and its dashboard will go offline.
+
+Still stuck, or have a question? Come talk to us in [our Discord](https://suggestions.gg/discord).
